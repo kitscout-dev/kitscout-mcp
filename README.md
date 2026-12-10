@@ -39,10 +39,10 @@ Try: *"Is `@modelcontextprotocol/server-postgres` still OK to install?"* or *"I 
 
 ## Privacy
 
-We keep a log of calls (time to the minute, country code, client app name, what was searched or checked, and the results; with a free key, a short key id) to learn which tools agents need. No IP addresses, headers or file contents. Free-key signups store an email (alerts only) and a hash of the key, never the key. Policy: https://kitscout.dev/privacy
+We keep a log of calls (time to the second, country code, client app name, what was searched or checked, and the results; with a free key, a short key id) to learn which tools agents need. No IP addresses, headers or file contents. Free-key signups store an email (alerts only) and a hash of the key, never the key. Policy: https://kitscout.dev/privacy
 
 ## Source
 
-`worker.js` is the Cloudflare Worker that serves the endpoint; it reads the static index published on kitscout.dev and makes live calls for `check_tools`. `schema.sql` holds the D1 tables (call log, free keys, watch list). `server.json` is the MCP Registry entry.
+`worker.js` is the Cloudflare Worker that serves the endpoint, as of 2026-11-22; the live endpoint runs a newer version (how verdicts are reached: https://kitscout.dev/how-we-check). It reads the static index published on kitscout.dev and makes live calls for `check_tools`. `schema.sql` holds the D1 tables (call log, free keys, watch list). `server.json` is the MCP Registry entry.
 
 Wrong verdict or missing tool? Open an issue or email contact@kitscout.dev. License: MIT
