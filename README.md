@@ -4,6 +4,7 @@
 [![Endpoint](https://img.shields.io/badge/endpoint-mcp.kitscout.dev%2Fmcp-E9B824)](https://kitscout.dev/mcp)
 [![KitScout MCP connector](https://glama.ai/mcp/connectors/dev.kitscout/kitscout/badges/score.svg)](https://glama.ai/mcp/connectors/dev.kitscout/kitscout)
 [![License: MIT](https://img.shields.io/badge/license-MIT-4D6A86)](LICENSE)
+[![KitScout check](https://mcp.kitscout.dev/badge?tool=https%3A%2F%2Fmcp.kitscout.dev%2Fmcp)](https://kitscout.dev/t/view?c=ai-agents&id=mcp:dev.kitscout/kitscout)
 
 **Check AI agent tools before you install them.** Your agent finds MCP servers, Agent Skills and Claude Code plugins on the web; KitScout tells it which ones are deprecated, abandoned, unofficial, renamed or down, and what to use instead. Backed by an index of ~99,000 tools with publisher identity, GitHub activity and a daily live check of every remote MCP server.
 
