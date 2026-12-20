@@ -2,9 +2,25 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "dev.kitscout/kitscout",
   "title": "KitScout",
-  "description": "Check MCP servers, skills and plugins before installing: maker, upkeep, live status. 88k tools.",
-  "version": "1.0.1",
+  "description": "Let AI look beyond the question: it finds the right tool mid-task and checks it still works.",
+  "version": "1.0.6",
   "websiteUrl": "https://kitscout.dev",
+  "icons": [
+    {
+      "src": "https://kitscout.dev/icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "500x500"
+      ]
+    },
+    {
+      "src": "https://kitscout.dev/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
   "remotes": [
     {
       "type": "streamable-http",
