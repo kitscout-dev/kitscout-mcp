@@ -3,7 +3,7 @@
   "name": "dev.kitscout/kitscout",
   "title": "KitScout",
   "description": "Let AI look beyond the question: it finds the right tool mid-task and checks it still works.",
-  "version": "1.0.6",
+  "version": "1.0.7",
   "websiteUrl": "https://kitscout.dev",
   "icons": [
     {
